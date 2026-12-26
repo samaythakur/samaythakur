@@ -72,8 +72,8 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 
 - **Problem:** A camera sees mold only once it is visible. A gas sensor can react to spoilage but can't see it.
 - **What I did:** In a team of four, I shared the wiring, trained the image model, made the web page and wrote the report.
-- **Result:** A working prototype that raises a light, a buzzer and a web alert.
-- **Limit:** We did not measure how often the whole system is right.
+- **Result:** A working prototype. In the demos, the image model labeled the test slice as moldy and the web page raised the alert.
+- **Limit:** The whole system was never measured, and the demos do not show the gas alarm.
 - **Tools:** ESP32-CAM, MQ-135, Arduino IDE, Python, TensorFlow/Keras, MobileNetV2, Flask
 
 <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><img src="images/bread.jpg" width="520" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></a>
