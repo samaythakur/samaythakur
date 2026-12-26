@@ -25,10 +25,24 @@ A Windows app that finds mold on bread from a photo, shows what it looked at, an
 
 <a href="https://samaythakur.vercel.app/#smartqc"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
 <a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf"><img src="images/btn_report.png" height="40" alt="Project report"></a>
-<a href="https://smartqc-on-device-visual-quality-inspection.streamlit.app/"><img src="images/btn_demo.png" height="40" alt="Web demo"></a>
 <a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><img src="images/btn_video.png" height="40" alt="Video"></a>
 
 <br clear="all">
+
+#### Try it yourself
+
+<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/Images/moldy_bread_slice.jpg"><img align="left" width="150" hspace="12" src="images/sample_bread.jpg" alt="Sample photo of a moldy slice of bread"></a>
+
+1. Open the sample bread photo and download it.
+2. Open the web demo and upload the photo.
+3. Press **Run Inspection**. The result should be **Defective**.
+
+<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/Images/moldy_bread_slice.jpg"><img src="images/btn_sample.png" height="40" alt="Sample bread photo"></a>
+<a href="https://smartqc-on-device-visual-quality-inspection.streamlit.app/"><img src="images/btn_demo.png" height="40" alt="Web demo"></a>
+
+<br clear="all">
+
+<sub>This photo is also in the training data, so it shows how the demo works, not how accurate it is. Photo: <a href="https://commons.wikimedia.org/wiki/File:Slice_of_bread_with_mould_%281%29.jpg">Vincent van Zeijst</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized.</sub>
 
 ### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
 
