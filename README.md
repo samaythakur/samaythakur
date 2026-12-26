@@ -166,8 +166,3 @@ SQL, Tableau, Power BI, PowerPoint, Git and GitHub, NLP, large language models, 
 ### Coursework
 
 Data structures and algorithms, object-oriented programming, databases, operating systems, computer networks
-
-### Certificates
-
-- **Git & GitHub: The Practical Guide**, Udemy, July 2026 ([Verify certificate](https://www.udemy.com/certificate/UC-d708a4ac-2c94-4422-9fc0-f583b640116c/))
-- **Learn C++ Programming: Beginner to Advance**, Udemy, June 2026 ([Verify certificate](https://www.udemy.com/certificate/UC-85875885-9317-49a5-896c-d19e5ea16865/))
