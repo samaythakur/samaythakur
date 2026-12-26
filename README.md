@@ -1,6 +1,6 @@
 # Hi, I'm Samay Thakur
 
-I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ramaiah Institute of Technology, Bengaluru, graduating in May 2027. I'm interested in product management, program management and AI.
+I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ramaiah Institute of Technology, Bengaluru, graduating in May 2027. I'm interested in Product Management, Program Management and Artificial Intelligence.
 
 **[Portfolio](https://samaythakur.vercel.app)** | **[LinkedIn](https://linkedin.com/in/samaythakur)** | **[Email](mailto:samaythakur999@gmail.com)**
 
