@@ -4,7 +4,20 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 
 **[Portfolio](https://samaythakur.vercel.app)** | **[LinkedIn](https://linkedin.com/in/samaythakur)** | **[Email](mailto:samaythakur999@gmail.com)**
 
-## Featured projects
+## Projects
+
+| Project | What I did | Result | Made for |
+|---|---|---|---|
+| **[SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)**<br>AI and data<br>[Demo](https://smartqc-on-device-visual-quality-inspection.streamlit.app/), [Video](https://samaythakur.vercel.app/media/smartqc_video.mp4), [Report](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf) | Took it from problem definition to a trained model, a working Windows app and a written report. | **1 mistake in 98 photos it had not trained on** | Qualcomm Snapdragon AI Lab Build & Present Challenge, September 2026 |
+| **[CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)**<br>Product and program<br>[Report](https://github.com/samaythakur/CynLr-EPM-PoC/blob/main/Report.pdf) | Turned the brief into a full program plan: work breakdown, dependencies, effort, risks, KPIs and review gates. | **9 workstreams, 138 tasks and 604 estimated hours** | CynLr engineering program management assignment, October 2026 |
+| **[Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy)**<br>Product and program<br>[Proposal](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf) | Wrote a growth strategy: causes, target users, three bets, metrics, experiments and a 90-day plan. | **3 bets, 5 experiments and a 90-day plan** | Product Space, as a candidate proposal, October 2026 |
+| **[Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)**<br>AI and data<br>[Notebook](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb), [Report](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf) | In a team of two, I collected the data, wrote the code, trained the LSTM and wrote the report. | **1.62% average error, but only 52% of directions right** | Course project, sixth semester, March – May 2026 |
+| **[Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)**<br>Automation<br>[Video](https://samaythakur.vercel.app/media/plc_video.mp4), [Report](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf) | In a team of three, I planned the machine order, wrote the ladder logic, tested it and wrote the report. | **9 machines started in sequence, 5 seconds apart** | Course project, sixth semester, 2025–26 |
+| **[AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)**<br>Hardware<br>[Video](https://samaythakur.vercel.app/media/bread_video.mp4), [Report](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf) | In a team of four, I shared the wiring, trained the image model, made the web page and wrote the report. | **Working prototype. The image model reached about 93% in validation** | Mini project, sixth semester, June 2026 |
+| **[Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System)**<br>Hardware<br>[Video](https://samaythakur.vercel.app/media/water_video.mp4), [Report](https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf) | In a team of four, I wrote the Arduino code and the report, and shared the wiring and testing. | **Bench prototype that reacts to “full” and “empty” distances** | CPS & IoT internship, MSRIT, August 2024 |
+| **[Tic-Tac-Toe](https://github.com/samaythakur/Tic-Tac-Toe)**<br>Software<br>[Code](https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py) | Built a two-player game with win and draw detection in Python. | **Playable game built with Python and Tkinter** | Practice project |
+
+## A closer look at two projects
 
 ### [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)
 
@@ -29,80 +42,6 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 <a href="https://github.com/samaythakur/CynLr-EPM-PoC"><img src="images/cynlr.jpg" width="640" alt="Phase 1 of the CynLr program plan in Asana"></a>
 
 **[Read the report](https://github.com/samaythakur/CynLr-EPM-PoC/blob/main/Report.pdf)**
-
-## More projects
-
-### [Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy)
-
-- **Problem:** Learners watch an interview once and don't come back.
-- **What I did:** Wrote a growth strategy: causes, target users, three bets, metrics, experiments and a 90-day plan.
-- **Result:** A 7-page proposal with five experiments, each with a clear rule to ship or stop.
-- **Limit:** I had no access to the product or its data, so targets are hypotheses.
-- **Methods:** Jobs-to-be-Done, RICE, North Star metric, A/B test design
-
-<a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy"><img src="images/product_space.jpg" width="520" alt="Six-step loop that brings learners back"></a>
-
-**[Read the proposal](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf)**
-
-### [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)
-
-- **Problem:** Can a neural network use past prices to say something useful about tomorrow's NIFTY 50 close?
-- **What I did:** In a team of two, I collected the data, wrote the code, trained the LSTM and wrote the report.
-- **Result:** 1.62% average price error, but only 52% of up or down moves called right.
-- **Limit:** A simple guess, that tomorrow equals today, does better. So it should not be used for trading.
-- **Tools:** Python, TensorFlow/Keras, Pandas, NumPy, scikit-learn, yfinance
-
-<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><img src="images/stock.jpg" width="520" alt="Actual and predicted NIFTY 50 closing prices"></a>
-
-**[Open the notebook](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb)** | **[Read the report](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf)**
-
-### [Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)
-
-- **Problem:** Power plant machines must start in a strict order. Starting them by hand invites mistakes.
-- **What I did:** In a team of three, I planned the machine order, wrote the ladder logic, tested it and wrote the report.
-- **Result:** 19 rungs of logic, with a 5-second wait between machines, documented in a report.
-- **Limit:** It moves on after a set time, without checking sensors.
-- **Tools:** Allen-Bradley CompactLogix, Studio 5000, ladder logic
-
-<a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic"><img src="images/plc.jpg" width="520" alt="Ladder logic from the PLC program"></a>
-
-**[Watch the video](https://samaythakur.vercel.app/media/plc_video.mp4)** | **[Read the report](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf)**
-
-### [AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)
-
-- **Problem:** A camera sees mold only once it is visible. A gas sensor can react to spoilage but can't see it.
-- **What I did:** In a team of four, I shared the wiring, trained the image model, made the web page and wrote the report.
-- **Result:** A working prototype. In the demos, the image model labeled the test slice as moldy and the web page raised the alert.
-- **Limit:** The whole system was never measured, and the demos do not show the gas alarm.
-- **Tools:** ESP32-CAM, MQ-135, Arduino IDE, Python, TensorFlow/Keras, MobileNetV2, Flask
-
-<a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><img src="images/bread.jpg" width="520" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></a>
-
-**[Watch the video](https://samaythakur.vercel.app/media/bread_video.mp4)** | **[Read the report](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf)**
-
-### [Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System)
-
-- **Problem:** Tanks overflow when someone forgets to switch off the pump.
-- **What I did:** In a team of four, I wrote the Arduino code and the report, and shared the wiring and testing.
-- **Result:** A bench prototype that reacts to "full" and "empty" distances.
-- **Limit:** It was tested on a bench, not on a real tank.
-- **Tools:** Arduino Uno, ultrasonic sensor, small pump, C/C++
-
-<a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><img src="images/water.jpg" width="520" alt="Arduino, ultrasonic sensor and pump on the bench"></a>
-
-**[Watch the video](https://samaythakur.vercel.app/media/water_video.mp4)** | **[Read the report](https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf)**
-
-### [Tic-Tac-Toe](https://github.com/samaythakur/Tic-Tac-Toe)
-
-- **Goal:** Learn how a desktop app responds to clicks.
-- **What I did:** Built a two-player game that finds wins and draws, then starts again.
-- **Result:** A working game in one short Python file.
-- **Limit:** It has no computer opponent and keeps no score.
-- **Tools:** Python, Tkinter
-
-<a href="https://github.com/samaythakur/Tic-Tac-Toe"><img src="images/tic_tac_toe.jpg" width="280" alt="The Tic-Tac-Toe game in progress"></a>
-
-**[See the code](https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py)**
 
 ## Tools I've used in these projects
 
