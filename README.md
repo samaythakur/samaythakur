@@ -1,21 +1,13 @@
 # Hi, I’m Samay Thakur.
 
-<img align="right" width="170" hspace="12" src="https://samaythakur.vercel.app/media/samay_thakur.jpg" alt="Samay Thakur">
-
-I’m a final-year engineering student in Bengaluru, graduating in May 2027. I study electronics and instrumentation, and I’m drawn to products: what to build, who it helps, and why.
+I'm a final-year B.E. student in Electronics and Instrumentation Engineering at M.S. Ramaiah Institute of Technology, Bengaluru, graduating in May 2027. I'm interested in Product Management, Program Management and Artificial Intelligence.
 
 So far I’ve built an app that checks bread for mold, planned a robotics program, and worked on sensors and automation.
 
-<a href="#projects"><img src="images/btn_projects.png" height="40" alt="See my projects"></a>
+<a href="https://drive.google.com/file/d/1dLAncsIqZOieRxDnlTVM34cvk6quA7js/view"><img src="images/btn_resume_main.png" height="40" alt="Resume"></a>
 <a href="https://samaythakur.vercel.app/"><img src="images/btn_portfolio.png" height="40" alt="Portfolio website"></a>
 <a href="https://linkedin.com/in/samaythakur"><img src="images/btn_linkedin.png" height="40" alt="LinkedIn"></a>
-<a href="https://drive.google.com/file/d/1dLAncsIqZOieRxDnlTVM34cvk6quA7js/view"><img src="images/btn_resume.png" height="40" alt="Resume"></a>
-
-<br clear="all">
-
-| Studying | Interested in | Based in |
-|---|---|---|
-| Bachelor of Engineering (B.E.) in Electronics and Instrumentation Engineering<br>M.S. Ramaiah Institute of Technology | Product Management, Program Management and Artificial Intelligence | Bengaluru, Karnataka, India |
+<a href="mailto:samaythakur999@gmail.com"><img src="images/btn_email.png" height="40" alt="Email me"></a>
 
 ## Projects
 
@@ -115,7 +107,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 </table>
 
 <details>
-<summary><b>Compare all projects</b></summary>
+<summary><b>Compare all projects: my part, result and what each was for</b></summary>
 <br>
 
 | Project | What I did | Result | Made for |
@@ -131,50 +123,16 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 
 </details>
 
-## About
+## Experience
 
-Engineering taught me to approach problems with curiosity, logic and structure.
-
-Working on products made me think more about the people who will use what I make.
-
-### Experience
-
-- **CPS & IoT intern**, Intra-institutional internship, MSRIT<br>Aug 2024<br>Built and tested an automatic water level control system in a team of four, using Arduino and an ultrasonic sensor. I wrote the C++ code.
-
-### Education
-
-- **B.E. in Electronics & Instrumentation Engineering**, M.S. Ramaiah Institute of Technology, Bengaluru<br>Oct 2023 – May 2027<br>CGPA 7.25 up to the 6th semester<br>SGPA 7.95 in the 6th semester
-- **CBSE Class X and XII**, Sunbeam School Varuna, Varanasi<br>Mar 2019 – Jun 2022<br>Class X 89.6%, Class XII 74.2%
-
-### Certificates
-
-- **Git & GitHub: The Practical Guide**, Udemy, July 2026<br>[Verify certificate](https://www.udemy.com/certificate/UC-d708a4ac-2c94-4422-9fc0-f583b640116c/)
-- **Learn C++ Programming: Beginner to Advance**, Udemy, June 2026<br>[Verify certificate](https://www.udemy.com/certificate/UC-85875885-9317-49a5-896c-d19e5ea16865/)
-
-### Activities
-
-- **Student member**, Instrument Society of India, IISc Bangalore Chapter<br>Nov 2023 – Oct 2027
-- **Blood-donation volunteer**, School and community drives<br>Community<br>Organized and supported drives and helped engage donors.
+**CPS & IoT intern**, MSRIT, August 2024. In a team of four, I wrote the Arduino code for the [water level control prototype](https://github.com/samaythakur/Automatic-Water-Level-Control-System) and shared the wiring and bench testing.
 
 ## Skills
 
-| Skill | What I can use | Used in |
+| Skill | What I used | Where |
 |---|---|---|
-| **Program management** | Work breakdown, dependency and risk management, milestone and KPI tracking, resource planning, Asana, Excel | [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC) |
-| **Product** | User segments, North Star metrics, RICE prioritization, experiment design | [Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy), [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection) |
-| **Machine learning** | Python, PyTorch, TensorFlow/Keras, computer vision, transfer learning, model evaluation, ONNX | [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection), [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python), [AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System) |
-| **Data analysis** | Pandas, NumPy, scikit-learn, exploratory analysis, time-series forecasting | [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
-| **Automation and embedded** | PLC ladder logic, Studio 5000, C/C++, Arduino, ESP32, ESP8266, sensors | [Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic), [AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System), [Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
-
-**Also familiar with:** SQL, Tableau, Power BI, PowerPoint, Git and GitHub, NLP, large language models, generative and agentic AI, prompt engineering
-
-**Coursework:** Data structures and algorithms, object-oriented programming, databases, operating systems, computer networks
-
-## Contact
-
-**[samaythakur999@gmail.com](mailto:samaythakur999@gmail.com)**
-
-<a href="mailto:samaythakur999@gmail.com"><img src="images/btn_email.png" height="40" alt="Email me"></a>
-<a href="https://linkedin.com/in/samaythakur"><img src="images/btn_linkedin.png" height="40" alt="LinkedIn"></a>
-<a href="https://samaythakur.vercel.app/"><img src="images/btn_portfolio.png" height="40" alt="Portfolio website"></a>
-<a href="https://drive.google.com/file/d/1dLAncsIqZOieRxDnlTVM34cvk6quA7js/view"><img src="images/btn_resume.png" height="40" alt="Resume"></a>
+| **Program management** | Work breakdown, dependency and risk management, milestone and KPI tracking, resource planning, Asana, Excel | [CynLr](https://github.com/samaythakur/CynLr-EPM-PoC) |
+| **Product** | User segments, North Star metrics, RICE prioritization, experiment design | [Product Space](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy), [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection) |
+| **Machine learning** | Python, PyTorch, TensorFlow/Keras, computer vision, transfer learning, model evaluation, ONNX | [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection), [Stock prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python), [Bread indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System) |
+| **Data analysis** | Pandas, NumPy, scikit-learn, exploratory analysis, time-series forecasting | [Stock prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
+| **Automation and embedded** | PLC ladder logic, Studio 5000, C/C++, Arduino, ESP32, sensors | [Power plant PLC](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic), [Bread indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System), [Water level](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
