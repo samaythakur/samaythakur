@@ -1,6 +1,6 @@
-<img align="right" width="190" src="https://samaythakur.vercel.app/media/samay_thakur.jpg" alt="Samay Thakur">
-
 # Hi, I’m Samay Thakur.
+
+<img align="right" width="170" hspace="12" src="https://samaythakur.vercel.app/media/samay_thakur.jpg" alt="Samay Thakur">
 
 I’m a final-year engineering student in Bengaluru, graduating in May 2027. I study electronics and instrumentation, and I’m drawn to products: what to build, who it helps, and why.
 
@@ -19,9 +19,9 @@ So far I’ve built an app that checks bread for mold, planned a robotics progra
 
 ## Projects
 
-<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection"><img align="right" width="410" src="images/smartqc.gif" alt="SmartQC checking a moldy slice of bread"></a>
-
 ### [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)
+
+<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection"><img align="right" width="410" hspace="12" src="images/smartqc.gif" alt="SmartQC checking a moldy slice of bread"></a>
 
 AI and data
 
@@ -38,9 +38,9 @@ A Windows app that finds mold on bread from a photo, shows what it looked at, an
 
 <br clear="all">
 
-<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><img align="left" width="410" src="images/cynlr_dashboard.jpg" alt="Asana dashboard for all 138 tasks"></a>
-
 ### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
+
+<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><img align="left" width="410" hspace="12" src="images/cynlr.jpg" alt="Phase 1 of the program plan in Asana"></a>
 
 Product and program
 
