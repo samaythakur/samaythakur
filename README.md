@@ -139,18 +139,14 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 
 ## Experience
 
-### Cyber-Physical Systems (CPS) and Internet of Things (IoT) Intern
+### CPS & IoT Intern
 
-**M.S. Ramaiah Institute of Technology, Bengaluru**<br>Intra-institutional internship | August 2024 | Team of four
+**Intra-Institutional Internship, M.S. Ramaiah Institute of Technology**<br>Bengaluru, India | August 2024
 
-**Project:** [Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System), a bench prototype that measures the water level and decides when the pump should run.
-
-- **Programming:** Wrote the Arduino program in C/C++ that reads an ultrasonic sensor, calculates the distance to the water surface, and sends the signal to start or stop the pump.
-- **Control logic:** Set separate limits for a full tank and an empty tank, so that small waves do not switch the pump signal on and off repeatedly.
-- **Testing:** Shared the wiring with the team and tested both limits on a bench, using a card in place of the water surface.
-- **Documentation:** Wrote the project report.
-
-**Tools:** Arduino Uno, ultrasonic sensor, C/C++
+- Designed a [water-level monitoring and automated pump-control system](https://github.com/samaythakur/Automatic-Water-Level-Control-System) in a team of four, using Arduino Uno and an ultrasonic sensor for non-contact water-level measurement.
+- Implemented threshold-based control logic in C++ to automate the pump ON/OFF signal, with the aim of preventing tank overflow.
+- Validated the system response at the full and empty limits in a bench test, and wrote the project report.
+- **Tools/Technologies:** Arduino Uno, ultrasonic sensor, C/C++
 
 ## Skills
 
