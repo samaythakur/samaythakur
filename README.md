@@ -100,7 +100,7 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 - **Limit:** It has no computer opponent and keeps no score.
 - **Tools:** Python, Tkinter
 
-<a href="https://github.com/samaythakur/Tic-Tac-Toe"><img src="images/tic_tac_toe.jpg" width="520" alt="The Tic-Tac-Toe game in progress"></a>
+<a href="https://github.com/samaythakur/Tic-Tac-Toe"><img src="images/tic_tac_toe.jpg" width="280" alt="The Tic-Tac-Toe game in progress"></a>
 
 **[See the code](https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py)**
 
