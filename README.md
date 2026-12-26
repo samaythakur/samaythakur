@@ -86,7 +86,7 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 - **What I did:** In a team of four, I wrote the Arduino code and the report, and shared the wiring and testing.
 - **Result:** A bench prototype that reacts to "full" and "empty" distances.
 - **Limit:** It was tested on a bench, not on a real tank.
-- **Tools:** Arduino Uno, ESP8266, ultrasonic sensor, C/C++
+- **Tools:** Arduino Uno, ultrasonic sensor, small pump, C/C++
 
 <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><img src="images/water.jpg" width="520" alt="Arduino, ultrasonic sensor and pump on the bench"></a>
 
