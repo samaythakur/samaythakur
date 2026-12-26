@@ -125,14 +125,22 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 
 ## Experience
 
-**CPS & IoT intern**, MSRIT, August 2024. In a team of four, I wrote the Arduino code for the [water level control prototype](https://github.com/samaythakur/Automatic-Water-Level-Control-System) and shared the wiring and bench testing.
+### CPS & IoT Intern
+
+**M.S. Ramaiah Institute of Technology, Bengaluru** (intra-institutional internship)<br>August 2024
+
+- Developed the Arduino program for an [automatic water level control prototype](https://github.com/samaythakur/Automatic-Water-Level-Control-System), using an ultrasonic sensor to measure distance without contact.
+- Set separate "full" and "empty" limits, so that small waves do not switch the pump signal on and off repeatedly.
+- Worked in a team of four on the wiring and bench testing, and wrote the project report.
+
+**Tools:** Arduino Uno, ultrasonic sensor, C/C++
 
 ## Skills
 
-| Skill | What I used | Where |
-|---|---|---|
-| **Program management** | Work breakdown, dependency and risk management, milestone and KPI tracking, resource planning, Asana, Excel | [CynLr](https://github.com/samaythakur/CynLr-EPM-PoC) |
-| **Product** | User segments, North Star metrics, RICE prioritization, experiment design | [Product Space](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy), [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection) |
-| **Machine learning** | Python, PyTorch, TensorFlow/Keras, computer vision, transfer learning, model evaluation, ONNX | [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection), [Stock prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python), [Bread indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System) |
-| **Data analysis** | Pandas, NumPy, scikit-learn, exploratory analysis, time-series forecasting | [Stock prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
-| **Automation and embedded** | PLC ladder logic, Studio 5000, C/C++, Arduino, ESP32, sensors | [Power plant PLC](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic), [Bread indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System), [Water level](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
+| Area | Skills | Tools and methods | Projects |
+|:---|:---|:---|:---|
+| **Program Management** | Work breakdown, dependency mapping, risk planning, effort estimation, KPI definition | Asana, Excel | [CynLr](https://github.com/samaythakur/CynLr-EPM-PoC) |
+| **Product Management** | User segmentation, prioritization, success metrics, experiment design | RICE, North Star metric, A/B test design | [Product Space](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy) |
+| **Machine Learning** | Image classification, transfer learning, time-series prediction, model evaluation | Python, PyTorch, TensorFlow/Keras, OpenCV, ONNX | [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)<br>[Stock prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)<br>[Bread indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System) |
+| **Data Analysis** | Data cleaning, exploratory analysis, visualization | Python, Pandas, NumPy, scikit-learn | [Stock prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
+| **Automation and Embedded Systems** | Sequence control, sensor integration, hardware prototyping | Studio 5000, PLC ladder logic, Arduino, ESP32-CAM, C/C++ | [Power plant PLC](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)<br>[Bread indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br>[Water level](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
