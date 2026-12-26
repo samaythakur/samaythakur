@@ -71,7 +71,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 <p>Product and program</p>
 <p>A plan to turn interviews people watch once into something they come back to practice every week.</p>
 <p><b>3 bets, 5 experiments and a 90-day plan</b></p>
-<p><a href="https://samaythakur.vercel.app/#product-space-growth">Learn more</a> | <a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf">Proposal</a></p>
+<p><a href="https://samaythakur.vercel.app/#product-space-growth"><img src="images/btn_learn.png" height="36" alt="Learn more"></a> <a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf"><img src="images/btn_proposal.png" height="36" alt="Proposal"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><img src="images/stock.jpg" width="100%" alt="Actual and predicted NIFTY 50 closing prices"></a>
@@ -79,7 +79,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 <p>AI and data</p>
 <p>A model that predicts the next day’s NIFTY 50 closing price, and a clear look at where it falls short.</p>
 <p><b>1.62% average error, but only 52% of directions right</b></p>
-<p><a href="https://samaythakur.vercel.app/#nifty-50-prediction">Learn more</a> | <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb">Notebook</a> | <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf">Report</a></p>
+<p><a href="https://samaythakur.vercel.app/#nifty-50-prediction"><img src="images/btn_learn.png" height="36" alt="Learn more"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb"><img src="images/btn_notebook.png" height="36" alt="Notebook"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="36" alt="Report"></a></p>
 </td>
 </tr>
 <tr>
@@ -89,7 +89,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 <p>Automation</p>
 <p>A PLC program that starts nine power plant machines in a safe order from one button, and stops them all with another.</p>
 <p><b>9 machines started in sequence, 5 seconds apart</b></p>
-<p><a href="https://samaythakur.vercel.app/#thermal-power-plant-plc">Learn more</a> | <a href="https://samaythakur.vercel.app/media/plc_video.mp4">Video</a> | <a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf">Report</a></p>
+<p><a href="https://samaythakur.vercel.app/#thermal-power-plant-plc"><img src="images/btn_learn.png" height="36" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/plc_video.mp4"><img src="images/btn_video.png" height="36" alt="Video"></a> <a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="36" alt="Report"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><img src="images/bread.jpg" width="100%" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></a>
@@ -97,7 +97,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 <p>Hardware</p>
 <p>A gas sensor and a small camera that work together to catch spoiled bread and raise an alert.</p>
 <p><b>Working prototype. The image model reached about 93% in validation</b></p>
-<p><a href="https://samaythakur.vercel.app/#bread-quality-indicator">Learn more</a> | <a href="https://samaythakur.vercel.app/media/bread_video.mp4">Video</a> | <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf">Report</a></p>
+<p><a href="https://samaythakur.vercel.app/#bread-quality-indicator"><img src="images/btn_learn.png" height="36" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/bread_video.mp4"><img src="images/btn_video.png" height="36" alt="Video"></a> <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="36" alt="Report"></a></p>
 </td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 <p>Hardware</p>
 <p>An Arduino that measures a tank without touching the water and decides when the pump should run.</p>
 <p><b>Bench prototype that reacts to “full” and “empty” distances</b></p>
-<p><a href="https://samaythakur.vercel.app/#water-level-control">Learn more</a> | <a href="https://samaythakur.vercel.app/media/water_video.mp4">Video</a> | <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf">Report</a></p>
+<p><a href="https://samaythakur.vercel.app/#water-level-control"><img src="images/btn_learn.png" height="36" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/water_video.mp4"><img src="images/btn_video.png" height="36" alt="Video"></a> <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="36" alt="Report"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/samaythakur/Tic-Tac-Toe"><img src="images/tic_tac_toe.jpg" width="100%" alt="The Tic-Tac-Toe game in progress"></a>
@@ -115,7 +115,7 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 <p>Software</p>
 <p>A two-player game with a clickable board that spots wins and draws, then resets for the next round.</p>
 <p><b>Playable game built with Python and Tkinter</b></p>
-<p><a href="https://samaythakur.vercel.app/#tic-tac-toe">Learn more</a> | <a href="https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py">Code</a></p>
+<p><a href="https://samaythakur.vercel.app/#tic-tac-toe"><img src="images/btn_learn.png" height="36" alt="Learn more"></a> <a href="https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py"><img src="images/btn_code.png" height="36" alt="Code"></a></p>
 </td>
 </tr>
 </table>
