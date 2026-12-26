@@ -156,5 +156,18 @@ An open-ended robotics brief, tracking and grasping moving objects, turned into 
 | **Program Management** | Work breakdown, dependency mapping, risk planning, effort estimation, KPI definition | Asana, Excel | [CynLr](https://github.com/samaythakur/CynLr-EPM-PoC) |
 | **Product Management** | User segmentation, prioritization, success metrics, experiment design | RICE, North Star metric, A/B test design | [Product&nbsp;Space](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy) |
 | **Machine Learning** | Image classification, transfer learning, time-series prediction, model evaluation | Python, PyTorch, TensorFlow/Keras, OpenCV, ONNX | [SmartQC](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)<br>[Stock&nbsp;prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)<br>[Bread&nbsp;indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System) |
-| **Data Analysis** | Data cleaning, exploratory analysis, visualization | Python, Pandas, NumPy, scikit-learn | [Stock&nbsp;prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
+| **Data & Analytics** | Data cleaning, exploratory analysis, visualization | Python, Pandas, NumPy, scikit-learn | [Stock&nbsp;prediction](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
 | **Automation and Embedded Systems** | Sequence control, sensor integration, hardware prototyping | Studio 5000, PLC ladder logic, Arduino, ESP32-CAM, C/C++ | [Power&nbsp;plant&nbsp;PLC](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)<br>[Bread&nbsp;indicator](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br>[Water&nbsp;level](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
+
+### Also familiar with
+
+SQL, Tableau, Power BI, PowerPoint, Git and GitHub, NLP, large language models, generative and agentic AI, prompt engineering
+
+### Coursework
+
+Data structures and algorithms, object-oriented programming, databases, operating systems, computer networks
+
+### Certificates
+
+- **Git & GitHub: The Practical Guide**, Udemy, July 2026 ([Verify certificate](https://www.udemy.com/certificate/UC-d708a4ac-2c94-4422-9fc0-f583b640116c/))
+- **Learn C++ Programming: Beginner to Advance**, Udemy, June 2026 ([Verify certificate](https://www.udemy.com/certificate/UC-85875885-9317-49a5-896c-d19e5ea16865/))
