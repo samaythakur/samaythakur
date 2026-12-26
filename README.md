@@ -16,7 +16,7 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 
 <a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection"><img src="images/smartqc.gif" width="640" alt="SmartQC checking a moldy slice of bread and showing the heatmap"></a>
 
-**[Try the web demo](https://smartqc-on-device-visual-quality-inspection.streamlit.app/)** | **[Sample bread photo to upload](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/Images/sample_moldy_bread.jpg)** | **[Watch the video](https://samaythakur.vercel.app/media/smartqc_video.mp4)**
+**[Try the web demo](https://smartqc-on-device-visual-quality-inspection.streamlit.app/)** | **[Sample bread photo to upload](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/Images/moldy_bread_slice.jpg)** | **[Watch the video](https://samaythakur.vercel.app/media/smartqc_video.mp4)**
 
 ### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
 
