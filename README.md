@@ -21,7 +21,7 @@ So far I’ve built an app that checks bread for mold, planned a robotics progra
 
 ### [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)
 
-<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection"><img align="right" width="410" hspace="12" src="images/smartqc.gif" alt="SmartQC checking a moldy slice of bread"></a>
+<a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><img align="right" width="410" hspace="12" src="images/smartqc.jpg" alt="SmartQC marking a moldy slice of bread as defective"></a>
 
 AI and data
 
