@@ -49,7 +49,7 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 - **Problem:** Can a neural network use past prices to say something useful about tomorrow's NIFTY 50 close?
 - **What I did:** In a team of two, I collected the data, wrote the code, trained the LSTM and wrote the report.
 - **Result:** 1.62% average price error, but only 52% of up or down moves called right.
-- **Limit:** It was not compared with a simple guess, so it should not be used for trading.
+- **Limit:** A simple guess, that tomorrow equals today, does better. So it should not be used for trading.
 - **Tools:** Python, TensorFlow/Keras, Pandas, NumPy, scikit-learn, yfinance
 
 <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><img src="images/stock.jpg" width="520" alt="Actual and predicted NIFTY 50 closing prices"></a>
@@ -91,6 +91,18 @@ I'm a final-year Electronics and Instrumentation Engineering student at M.S. Ram
 <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><img src="images/water.jpg" width="520" alt="Arduino, ultrasonic sensor and pump on the bench"></a>
 
 **[Watch the video](https://samaythakur.vercel.app/media/water_video.mp4)** | **[Read the report](https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf)**
+
+### [Tic-Tac-Toe](https://github.com/samaythakur/Tic-Tac-Toe)
+
+- **Goal:** Learn how a desktop app responds to clicks.
+- **What I did:** Built a two-player game that finds wins and draws, then starts again.
+- **Result:** A working game in one short Python file.
+- **Limit:** It has no computer opponent and keeps no score.
+- **Tools:** Python, Tkinter
+
+<a href="https://github.com/samaythakur/Tic-Tac-Toe"><img src="images/tic_tac_toe.jpg" width="520" alt="The Tic-Tac-Toe game in progress"></a>
+
+**[See the code](https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py)**
 
 ## Tools I've used in these projects
 
