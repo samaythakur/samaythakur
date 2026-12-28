@@ -21,9 +21,8 @@ AI and data
 
 An offline Windows application that uses computer vision to detect mold on bread, highlights the area behind each decision, and refers uncertain cases to a person.
 
-**99.0%** accuracy on 98 unseen photos<br>
-**40 of 40** fresh slices classified correctly<br>
-**4.5 ms** typical time per photo on a laptop CPU
+Result<br>
+**The model classified 97 of 98 unseen photos correctly, including all 40 fresh slices.**
 
 <a href="https://samaythakur.vercel.app/#smartqc"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
 <a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf"><img src="images/btn_report.png" height="40" alt="Project report"></a>
@@ -54,9 +53,8 @@ Product and program
 
 An engineering program plan for a robotic system that tracks and grasps moving objects, covering work breakdown, dependencies, effort, risks, KPIs and review gates.
 
-**138** tasks: 41 activities and 97 subtasks<br>
-**604** person-hours estimated<br>
-**21** KPIs: 13 leading and 8 lagging
+Result<br>
+**The plan organizes 138 tasks across 9 workstreams, with 604 estimated hours and 21 KPIs.**
 
 <a href="https://samaythakur.vercel.app/#cynlr-program-plan"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
 <a href="https://github.com/samaythakur/CynLr-EPM-PoC/blob/main/Report.pdf"><img src="images/btn_report.png" height="40" alt="Project report"></a>
