@@ -194,7 +194,7 @@ Result<br><b>The game works and resets itself after every round.</b>
 | **Data Analysis** | Data cleaning, exploratory analysis, visualization | Python, Pandas, NumPy, scikit-learn | [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
 | **Automation and Embedded Systems** | Sequence control, sensor integration, hardware prototyping | Studio 5000, PLC ladder logic, Arduino, ESP32-CAM, C/C++ | [Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)<br><br>[AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br><br>[Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
 
-### Also familiar with
+### Other Skills
 
 SQL, Tableau, Power BI, PowerPoint, Git and GitHub, NLP, large language models, generative and agentic AI, prompt engineering
 
