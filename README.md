@@ -25,7 +25,7 @@ Result<br>
 **The model classified 97 of 98 unseen photos correctly, including all 40 fresh slices.**
 
 <a href="https://samaythakur.vercel.app/#smartqc"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf"><img src="images/btn_report.png" height="40" alt="Project report"></a>
+<a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
 <a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><img src="images/btn_video.png" height="40" alt="Video"></a>
 
 <br clear="all">
@@ -62,7 +62,7 @@ Result<br>
 **The plan organizes 138 tasks across 9 workstreams, with 604 estimated hours and 21 KPIs.**
 
 <a href="https://samaythakur.vercel.app/#cynlr-program-plan"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://github.com/samaythakur/CynLr-EPM-PoC/blob/main/Report.pdf"><img src="images/btn_report.png" height="40" alt="Project report"></a>
+<a href="https://github.com/samaythakur/CynLr-EPM-PoC/blob/main/Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
 
 <br clear="all">
 
