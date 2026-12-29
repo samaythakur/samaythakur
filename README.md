@@ -15,7 +15,7 @@ He will graduate in May 2027 with a bachelor’s degree in electronics and instr
 
 ### [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)
 
-<a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><picture><source media="(min-width: 1012px)" srcset="images/smartqc.webp 2.78x"><img align="right" hspace="12" src="images/smartqc.webp" alt="SmartQC marking a moldy slice of bread as defective"></picture></a>
+<a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><picture><source media="(min-width: 1012px)" srcset="images/smartqc.webp 2.78x"><img align="right" src="images/smartqc.webp" alt="SmartQC marking a moldy slice of bread as defective"></picture></a>
 
 AI and data
 
@@ -48,7 +48,7 @@ Result<br>
 
 ### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
 
-<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><picture><source media="(min-width: 1012px)" srcset="images/cynlr.webp 2.5x"><img align="right" hspace="12" src="images/cynlr.webp" alt="Phase 1 of the program plan in Asana"></picture></a>
+<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><picture><source media="(min-width: 1012px)" srcset="images/cynlr.webp 2.5x"><img align="right" src="images/cynlr.webp" alt="Phase 1 of the program plan in Asana"></picture></a>
 
 Product and program
 
@@ -66,7 +66,7 @@ Result<br>
 
 ### [Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy)
 
-<a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy"><picture><source media="(min-width: 1012px)" srcset="images/product_space.webp 2.5x"><img align="right" hspace="12" src="images/product_space.webp" alt="Six-step loop that brings learners back"></picture></a>
+<a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy"><picture><source media="(min-width: 1012px)" srcset="images/product_space.webp 2.5x"><img align="right" src="images/product_space.webp" alt="Six-step loop that brings learners back"></picture></a>
 
 Product and program
 
@@ -82,7 +82,7 @@ Result<br>
 
 ### [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)
 
-<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><picture><source media="(min-width: 1012px)" srcset="images/stock.webp 2.5x"><img align="right" hspace="12" src="images/stock.webp" alt="Actual and predicted NIFTY 50 closing prices"></picture></a>
+<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><picture><source media="(min-width: 1012px)" srcset="images/stock.webp 2.5x"><img align="right" src="images/stock.webp" alt="Actual and predicted NIFTY 50 closing prices"></picture></a>
 
 AI and data
 
@@ -99,7 +99,7 @@ Result<br>
 
 ### [Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)
 
-<a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic"><picture><source media="(min-width: 1012px)" srcset="images/plc.webp 2.5x"><img align="right" hspace="12" src="images/plc.webp" alt="Ladder logic from the PLC program"></picture></a>
+<a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic"><picture><source media="(min-width: 1012px)" srcset="images/plc.webp 2.5x"><img align="right" src="images/plc.webp" alt="Ladder logic from the PLC program"></picture></a>
 
 Automation
 
@@ -116,7 +116,7 @@ Result<br>
 
 ### [AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)
 
-<a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><picture><source media="(min-width: 1012px)" srcset="images/bread.webp 2.5x"><img align="right" hspace="12" src="images/bread.webp" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></picture></a>
+<a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><picture><source media="(min-width: 1012px)" srcset="images/bread.webp 2.5x"><img align="right" src="images/bread.webp" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></picture></a>
 
 Hardware
 
@@ -133,7 +133,7 @@ Result<br>
 
 ### [Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System)
 
-<a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><picture><source media="(min-width: 1012px)" srcset="images/water.webp 2.5x"><img align="right" hspace="12" src="images/water.webp" alt="Arduino, ultrasonic sensor and pump on the bench"></picture></a>
+<a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><picture><source media="(min-width: 1012px)" srcset="images/water.webp 2.5x"><img align="right" src="images/water.webp" alt="Arduino, ultrasonic sensor and pump on the bench"></picture></a>
 
 Hardware
 
@@ -150,7 +150,7 @@ Result<br>
 
 ### [Tic-Tac-Toe](https://github.com/samaythakur/Tic-Tac-Toe)
 
-<a href="https://github.com/samaythakur/Tic-Tac-Toe"><picture><source media="(min-width: 1012px)" srcset="images/tic_tac_toe.webp 2.5x"><img align="right" hspace="12" src="images/tic_tac_toe.webp" alt="The Tic-Tac-Toe game in progress"></picture></a>
+<a href="https://github.com/samaythakur/Tic-Tac-Toe"><picture><source media="(min-width: 1012px)" srcset="images/tic_tac_toe.webp 2.5x"><img align="right" src="images/tic_tac_toe.webp" alt="The Tic-Tac-Toe game in progress"></picture></a>
 
 Software
 
