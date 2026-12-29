@@ -50,9 +50,9 @@ Result<br>
 
 </details>
 
-### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
+<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><picture><source media="(min-width: 1280px)" srcset="images/cynlr_left.webp 2.308x"><source media="(min-width: 1012px)" srcset="images/cynlr_left_small.webp 3.103x"><img align="left" src="images/cynlr_phone.webp" alt="Phase 1 of the program plan in Asana"></picture></a>
 
-<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><picture><source media="(min-width: 1012px)" srcset="images/cynlr.webp 2.5x"><img align="right" src="images/cynlr.webp" alt="Phase 1 of the program plan in Asana"></picture></a>
+### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
 
 Product and program
 
