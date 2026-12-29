@@ -15,7 +15,7 @@ He will graduate in May 2027 with a bachelor’s degree in electronics and instr
 
 ### [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)
 
-<a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><picture><source media="(min-width: 1012px)" srcset="images/smartqc.webp 2.78x"><img align="right" src="images/smartqc.webp" alt="SmartQC marking a moldy slice of bread as defective"></picture></a>
+<a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><picture><source media="(min-width: 1280px)" srcset="images/smartqc.webp 2.78x"><source media="(min-width: 900px)" srcset="images/smartqc_right_small.webp 3.448x"><img align="right" src="images/smartqc.webp" alt="SmartQC marking a moldy slice of bread as defective"></picture></a>
 
 AI and data
 
@@ -50,7 +50,7 @@ Result<br>
 
 </details>
 
-<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><picture><source media="(min-width: 1280px)" srcset="images/cynlr_left.webp 2.308x"><source media="(min-width: 1012px)" srcset="images/cynlr_left_small.webp 3.103x"><img align="left" src="images/cynlr_phone.webp" alt="Phase 1 of the program plan in Asana"></picture></a>
+<a href="https://github.com/samaythakur/CynLr-EPM-PoC"><picture><source media="(min-width: 1280px)" srcset="images/cynlr_left.webp 2.308x"><source media="(min-width: 900px)" srcset="images/cynlr_left_small.webp 3.103x"><img align="left" src="images/cynlr_phone.webp" alt="Phase 1 of the program plan in Asana"></picture></a>
 
 ### [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)
 
