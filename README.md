@@ -194,13 +194,13 @@ Result<br>
 
 ## Skills
 
-| Area | Skills | Tools and methods | Projects |
-|:---|:---|:---|:---|
-| **Program Management** | Program planning, cross-functional planning, dependency and risk management, milestone and KPI tracking, resource planning | Asana, Excel | [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC) |
-| **Product Management** | User segmentation, prioritization, success metrics, experiment design | RICE, North Star metric, A/B test design | [Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy) |
-| **Artificial Intelligence** | Machine learning, computer vision, image classification, transfer learning, time-series prediction, model evaluation | Python, PyTorch, TensorFlow/Keras, OpenCV, scikit-learn, ONNX, Grad-CAM | [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)<br><br>[AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br><br>[Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
-| **Data Analysis** | Data cleaning, exploratory analysis, visualization | Python, Pandas, NumPy, scikit-learn | [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
-| **Automation and Embedded Systems** | Sequence control, sensor integration, hardware prototyping | Studio 5000, PLC ladder logic, Arduino, ESP32-CAM, C/C++ | [Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)<br><br>[AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br><br>[Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
+| Area | Skills and tools | Projects |
+|:---|:---|:---|
+| **Program Management** | Program planning, cross-functional planning, dependency and risk management, milestone and KPI tracking, resource planning<br><br>Asana, Excel | [CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC) |
+| **Product Management** | User segmentation, prioritization, success metrics, experiment design<br><br>RICE, North Star metric, A/B test design | [Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy) |
+| **Artificial Intelligence** | Machine learning, computer vision, image classification, transfer learning, time-series prediction, model evaluation<br><br>Python, PyTorch, TensorFlow/Keras, OpenCV, scikit-learn, ONNX, Grad-CAM | [SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)<br><br>[AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br><br>[Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
+| **Data Analysis** | Data cleaning, exploratory analysis, visualization<br><br>Python, Pandas, NumPy, scikit-learn | [Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python) |
+| **Automation and Embedded Systems** | Sequence control, sensor integration, hardware prototyping<br><br>Studio 5000, PLC ladder logic, Arduino, ESP32-CAM, C/C++ | [Automation of Thermal Power Plant Using PLC Ladder Logic](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)<br><br>[AI-Based Bread Quality Indicator System](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)<br><br>[Automatic Water Level Control System](https://github.com/samaythakur/Automatic-Water-Level-Control-System) |
 
 ### Other Skills
 
