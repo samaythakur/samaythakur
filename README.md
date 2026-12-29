@@ -68,125 +68,92 @@ Result<br>
 
 ## More projects
 
-Select a project to see its picture, details and links.
-
-<details>
-<summary><b>Product Space Interview Growth Strategy</b><br>The 7-page proposal sets out 3 bets, 5 experiments and a 90-day plan.</summary>
-<br>
-
-<a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy"><picture><source media="(min-width: 1012px)" srcset="images/product_space.webp 2.5x"><img align="right" src="images/product_space.webp" alt="Six-step loop that brings learners back"></picture></a>
-
-Product and program
-
-A product growth strategy that turns one-time interview videos into weekly practice, covering target users, prioritized bets, success metrics and experiments.
-
-<a href="https://samaythakur.vercel.app/#product-space-growth"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf"><img src="images/btn_proposal.png" height="40" alt="Proposal"></a>
-
-[Open the project on GitHub](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy)
-
-<br clear="all">
-
-</details>
-
-<details>
-<summary><b>Stock Market Price Prediction &amp; Analysis Using Python</b><br>The model reached an average price error of 1.62% and a directional accuracy of 52% over 274 test days.</summary>
-<br>
-
-<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><picture><source media="(min-width: 1012px)" srcset="images/stock.webp 2.5x"><img align="right" src="images/stock.webp" alt="Actual and predicted NIFTY 50 closing prices"></picture></a>
-
-AI and data
-
-An LSTM neural network that forecasts the next day’s NIFTY 50 closing price from past prices, evaluated on both price error and direction.
-
-<a href="https://samaythakur.vercel.app/#nifty-50-prediction"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb"><img src="images/btn_notebook.png" height="40" alt="Notebook"></a>
-<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
-
-[Open the project on GitHub](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)
-
-<br clear="all">
-
-</details>
-
-<details>
-<summary><b>Automation of Thermal Power Plant Using PLC Ladder Logic</b><br>The program completes the full startup sequence in about 40 seconds, using 19 rungs and 8 timers.</summary>
-<br>
-
-<a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic"><picture><source media="(min-width: 1012px)" srcset="images/plc.webp 2.5x"><img align="right" src="images/plc.webp" alt="Ladder logic from the PLC program"></picture></a>
-
-Automation
-
-A PLC ladder logic program that automates the startup of nine thermal power plant machines in a fixed, safe sequence, with a single Stop control.
-
-<a href="https://samaythakur.vercel.app/#thermal-power-plant-plc"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://samaythakur.vercel.app/media/plc_video.mp4"><img src="images/btn_video.png" height="40" alt="Video"></a>
-<a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
-
-[Open the project on GitHub](https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic)
-
-<br clear="all">
-
-</details>
-
-<details>
-<summary><b>AI-Based Bread Quality Indicator System</b><br>The prototype works, and its image model reached about 93% accuracy in validation.</summary>
-<br>
-
-<a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><picture><source media="(min-width: 1012px)" srcset="images/bread.webp 2.5x"><img align="right" src="images/bread.webp" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></picture></a>
-
-Hardware
-
-A low-cost embedded system that combines a gas sensor with a camera-based image model to detect bread spoilage and raise an alert on a web page.
-
-<a href="https://samaythakur.vercel.app/#bread-quality-indicator"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://samaythakur.vercel.app/media/bread_video.mp4"><img src="images/btn_video.png" height="40" alt="Video"></a>
-<a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
-
-[Open the project on GitHub](https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System)
-
-<br clear="all">
-
-</details>
-
-<details>
-<summary><b>Automatic Water Level Control System</b><br>The bench prototype responded correctly at both the full and empty limits.</summary>
-<br>
-
-<a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><picture><source media="(min-width: 1012px)" srcset="images/water.webp 2.5x"><img align="right" src="images/water.webp" alt="Arduino, ultrasonic sensor and pump on the bench"></picture></a>
-
-Hardware
-
-An Arduino-based control system that measures tank water level with a non-contact ultrasonic sensor and operates the pump automatically at set limits.
-
-<a href="https://samaythakur.vercel.app/#water-level-control"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://samaythakur.vercel.app/media/water_video.mp4"><img src="images/btn_video.png" height="40" alt="Video"></a>
-<a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
-
-[Open the project on GitHub](https://github.com/samaythakur/Automatic-Water-Level-Control-System)
-
-<br clear="all">
-
-</details>
-
-<details>
-<summary><b>Tic-Tac-Toe</b><br>The game works and resets itself after every round.</summary>
-<br>
-
-<a href="https://github.com/samaythakur/Tic-Tac-Toe"><picture><source media="(min-width: 1012px)" srcset="images/tic_tac_toe.webp 2.5x"><img align="right" src="images/tic_tac_toe.webp" alt="The Tic-Tac-Toe game in progress"></picture></a>
-
-Software
-
-A two-player desktop game built with Python and Tkinter, with automatic win and draw detection.
-
-<a href="https://samaythakur.vercel.app/#tic-tac-toe"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
-<a href="https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py"><img src="images/btn_code.png" height="40" alt="Code"></a>
-
-[Open the project on GitHub](https://github.com/samaythakur/Tic-Tac-Toe)
-
-<br clear="all">
-
-</details>
+<table>
+<tbody><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy"><img src="images/product_space.webp" width="100%" alt="Six-step loop that brings learners back"></a>
+<h4><a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy">Product Space Interview Growth Strategy</a></h4>
+<p>A product growth strategy that turns one-time interview videos into weekly practice, covering target users, prioritized bets, success metrics and experiments.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python"><img src="images/stock.webp" width="100%" alt="Actual and predicted NIFTY 50 closing prices"></a>
+<h4><a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python">Stock Market Price Prediction &amp; Analysis Using Python</a></h4>
+<p>An LSTM neural network that forecasts the next day’s NIFTY 50 closing price from past prices, evaluated on both price error and direction.</p>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+Result<br><b>The 7-page proposal sets out 3 bets, 5 experiments and a 90-day plan.</b>
+</td>
+<td width="50%" valign="top">
+Result<br><b>The model reached an average price error of 1.62% and a directional accuracy of 52% over 274 test days.</b>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+<a href="https://samaythakur.vercel.app/#product-space-growth"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf"><img src="images/btn_proposal.png" height="34" alt="Proposal"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://samaythakur.vercel.app/#nifty-50-prediction"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb"><img src="images/btn_notebook.png" height="34" alt="Notebook"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic"><img src="images/plc.webp" width="100%" alt="Ladder logic from the PLC program"></a>
+<h4><a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic">Automation of Thermal Power Plant Using PLC Ladder Logic</a></h4>
+<p>A PLC ladder logic program that automates the startup of nine thermal power plant machines in a fixed, safe sequence, with a single Stop control.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System"><img src="images/bread.webp" width="100%" alt="ESP32-CAM, gas sensor, light and buzzer on the test board"></a>
+<h4><a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System">AI-Based Bread Quality Indicator System</a></h4>
+<p>A low-cost embedded system that combines a gas sensor with a camera-based image model to detect bread spoilage and raise an alert on a web page.</p>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+Result<br><b>The program completes the full startup sequence in about 40 seconds, using 19 rungs and 8 timers.</b>
+</td>
+<td width="50%" valign="top">
+Result<br><b>The prototype works, and its image model reached about 93% accuracy in validation.</b>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+<a href="https://samaythakur.vercel.app/#thermal-power-plant-plc"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/plc_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://samaythakur.vercel.app/#bread-quality-indicator"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/bread_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System"><img src="images/water.webp" width="100%" alt="Arduino, ultrasonic sensor and pump on the bench"></a>
+<h4><a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System">Automatic Water Level Control System</a></h4>
+<p>An Arduino-based control system that measures tank water level with a non-contact ultrasonic sensor and operates the pump automatically at set limits.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/samaythakur/Tic-Tac-Toe"><img src="images/tic_tac_toe.webp" width="100%" alt="The Tic-Tac-Toe game in progress"></a>
+<h4><a href="https://github.com/samaythakur/Tic-Tac-Toe">Tic-Tac-Toe</a></h4>
+<p>A two-player desktop game built with Python and Tkinter, with automatic win and draw detection.</p>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+Result<br><b>The bench prototype responded correctly at both the full and empty limits.</b>
+</td>
+<td width="50%" valign="top">
+Result<br><b>The game works and resets itself after every round.</b>
+</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top">
+<a href="https://samaythakur.vercel.app/#water-level-control"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/water_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://samaythakur.vercel.app/#tic-tac-toe"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py"><img src="images/btn_code.png" height="34" alt="Code"></a>
+</td>
+</tr></tbody>
+</table>
 
 <details>
 <summary><b>Compare all projects</b></summary>
