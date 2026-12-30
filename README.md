@@ -22,7 +22,7 @@ AI and data
 An offline Windows application that uses computer vision to detect mold on bread, highlights the area behind each decision, and refers uncertain cases to a person.
 
 Result<br>
-**The model classified 97 of 98 unseen photos correctly, including all 40 fresh slices.**
+**The model classified 97 of 98 validation photos correctly, including all 40 fresh slices.**
 
 <a href="https://samaythakur.vercel.app/#smartqc"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
 <a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
@@ -161,7 +161,7 @@ Result<br><b>The game works and resets itself after every round.</b>
 
 | Project | Result | Made for |
 |---|---|---|
-| **[SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)**<br>AI and data | The model classified 97 of 98 unseen photos correctly, including all 40 fresh slices. | Qualcomm Snapdragon AI Lab Build & Present Challenge, September – October 2026 |
+| **[SmartQC: On-Device Visual Quality Inspection](https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection)**<br>AI and data | The model classified 97 of 98 validation photos correctly, including all 40 fresh slices. | Qualcomm Snapdragon AI Lab Build & Present Challenge, September – October 2026 |
 | **[CynLr Engineering Program Management (EPM) Proof of Concept](https://github.com/samaythakur/CynLr-EPM-PoC)**<br>Product and program | The plan organizes 138 tasks across 9 workstreams, with 604 estimated hours and 21 KPIs. | CynLr engineering program management assignment, October 2026 |
 | **[Product Space Interview Growth Strategy](https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy)**<br>Product and program | The 7-page proposal sets out 3 bets, 5 experiments and a 90-day plan. | Product Space, as a candidate proposal, October 2026 |
 | **[Stock Market Price Prediction & Analysis Using Python](https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python)**<br>AI and data | The model reached an average price error of 1.62% and a directional accuracy of 52% over 274 test days. | Course project, sixth semester, March – May 2026 |
