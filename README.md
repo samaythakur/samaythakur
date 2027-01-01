@@ -24,7 +24,7 @@ An offline Windows application that uses computer vision to detect mold on bread
 Result<br>
 **The model classified 97 of 98 validation photos correctly, including all 40 fresh slices.**
 
-<a href="https://samaythakur.vercel.app/#smartqc"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
+<a href="https://samaythakur.vercel.app/#smartqc"><img src="images/btn_learn_line.png" height="40" alt="Learn more"></a>
 <a href="https://github.com/samaythakur/SmartQC-On-Device-Visual-Quality-Inspection/blob/main/SmartQC_Project_Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
 <a href="https://samaythakur.vercel.app/media/smartqc_video.mp4"><img src="images/btn_video.png" height="40" alt="Video"></a>
 
@@ -61,7 +61,7 @@ An engineering program plan for a robotic system that tracks and grasps moving o
 Result<br>
 **The plan organizes 138 tasks across 9 workstreams, with 604 estimated hours and 21 KPIs.**
 
-<a href="https://samaythakur.vercel.app/#cynlr-program-plan"><img src="images/btn_learn.png" height="40" alt="Learn more"></a>
+<a href="https://samaythakur.vercel.app/#cynlr-program-plan"><img src="images/btn_learn_line.png" height="40" alt="Learn more"></a>
 <a href="https://github.com/samaythakur/CynLr-EPM-PoC/blob/main/Report.pdf"><img src="images/btn_shortreport.png" height="40" alt="Report"></a>
 
 <br clear="all">
@@ -91,10 +91,10 @@ Result<br><b>The model reached an average price error of 1.62% and a directional
 </tr></tbody>
 <tbody><tr>
 <td width="50%" valign="top">
-<a href="https://samaythakur.vercel.app/#product-space-growth"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf"><img src="images/btn_proposal.png" height="34" alt="Proposal"></a>
+<a href="https://samaythakur.vercel.app/#product-space-growth"><img src="images/btn_learn_line.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Product-Space-Interview-Growth-Strategy/blob/main/Documentation.pdf"><img src="images/btn_proposal.png" height="34" alt="Proposal"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://samaythakur.vercel.app/#nifty-50-prediction"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb"><img src="images/btn_notebook.png" height="34" alt="Notebook"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+<a href="https://samaythakur.vercel.app/#nifty-50-prediction"><img src="images/btn_learn_line.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Demonstration.ipynb"><img src="images/btn_notebook.png" height="34" alt="Notebook"></a> <a href="https://github.com/samaythakur/Stock-Market-Price-Prediction-and-Analysis-Using-Python/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
 </td>
 </tr></tbody>
 <tbody><tr>
@@ -119,10 +119,10 @@ Result<br><b>The prototype works, and its image model reached about 93% accuracy
 </tr></tbody>
 <tbody><tr>
 <td width="50%" valign="top">
-<a href="https://samaythakur.vercel.app/#thermal-power-plant-plc"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/plc_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+<a href="https://samaythakur.vercel.app/#thermal-power-plant-plc"><img src="images/btn_learn_line.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/plc_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/Automation-of-Thermal-Power-Plant-Using-PLC-Ladder-Logic/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://samaythakur.vercel.app/#bread-quality-indicator"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/bread_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+<a href="https://samaythakur.vercel.app/#bread-quality-indicator"><img src="images/btn_learn_line.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/bread_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/AI-Based-Bread-Quality-Indicator-System/blob/main/Report%20%26%20PPT/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
 </td>
 </tr></tbody>
 <tbody><tr>
@@ -147,10 +147,10 @@ Result<br><b>The game works and resets itself after every round.</b>
 </tr></tbody>
 <tbody><tr>
 <td width="50%" valign="top">
-<a href="https://samaythakur.vercel.app/#water-level-control"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/water_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
+<a href="https://samaythakur.vercel.app/#water-level-control"><img src="images/btn_learn_line.png" height="34" alt="Learn more"></a> <a href="https://samaythakur.vercel.app/media/water_video.mp4"><img src="images/btn_video.png" height="34" alt="Video"></a> <a href="https://github.com/samaythakur/Automatic-Water-Level-Control-System/blob/main/Report/Report.pdf"><img src="images/btn_shortreport.png" height="34" alt="Report"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://samaythakur.vercel.app/#tic-tac-toe"><img src="images/btn_learn.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py"><img src="images/btn_code.png" height="34" alt="Code"></a>
+<a href="https://samaythakur.vercel.app/#tic-tac-toe"><img src="images/btn_learn_line.png" height="34" alt="Learn more"></a> <a href="https://github.com/samaythakur/Tic-Tac-Toe/blob/main/Software%20Implementation/Tic%20Tac%20Toe.py"><img src="images/btn_code.png" height="34" alt="Code"></a>
 </td>
 </tr></tbody>
 </table>
